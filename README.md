@@ -13,13 +13,7 @@ dan keluar melalui palang otomatis dengan `Future.delayed`; biaya dihitung
 berdasarkan jenis kendaraan dan durasi parkir, sedangkan aktivitas disiarkan
 melalui `Stream` broadcast untuk ditampilkan di pos jaga.
 
-Dari folder proyek `tugas_rutin_04`, jalankan:
 
-```powershell
-dart pub get
-dart run
-dart test
-```
 
 ## Diagram Kelas
 
