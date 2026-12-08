@@ -65,7 +65,8 @@ classDiagram
 Jalankan program dan simpan tangkapan layar terminal sebagai
 ![Keluaran program](screenshot/keluaran.png)
 
-![Keluaran program](screenshot/keluaran.png)
+<img width="606" height="412" alt="image" src="https://github.com/user-attachments/assets/93bb0d3b-c67e-4b84-88a6-927b0c2e1704" />
+
 
 ## Penjelasan (enkapsulasi, polimorfisme, async)
 
