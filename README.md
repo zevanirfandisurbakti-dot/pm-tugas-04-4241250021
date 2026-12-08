@@ -63,7 +63,7 @@ classDiagram
 ## Tangkapan Layar Keluaran
 
 Jalankan program dan simpan tangkapan layar terminal sebagai
-`screenshot/keluaran.png`.
+![Keluaran program](screenshot/keluaran.png)
 
 ![Keluaran program](screenshot/keluaran.png)
 
